@@ -48,7 +48,6 @@ def create_features(text):
     # Check for quantifiable achievements
     has_numbers = 1 if any(char.isdigit() for char in text) else 0
     
-    # Check for certifications
     has_cert = 1 if 'certified' in text_lower or 'certification' in text_lower else 0
     
     # Text length (normalized)
