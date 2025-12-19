@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎯 AI Resume Analyzer - Full Stack
 
 Complete ML-powered resume analysis system with React frontend and Flask backend.
@@ -147,3 +148,7 @@ const BACKEND_URL = 'http://localhost:5000';
 ## License
 
 MIT
+=======
+# Ai-resume-analyzer
+AI-powered resume analyzer frontend that extracts text from PDF, calculates ATS score, finds matched skills &amp; skill gaps, and integrates with a backend API using TypeScript, axios, and pdf.js.
+>>>>>>> 5f8a83024d580169c9385463eec985714fa9f1ce
