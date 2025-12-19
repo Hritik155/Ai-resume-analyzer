@@ -1,0 +1,45 @@
+JOHN DOE
+Software Engineer
+Email: john.doe@email.com | Phone: (555) 123-4567
+GitHub: github.com/johndoe | Portfolio: johndoe.dev
+
+PROFESSIONAL SUMMARY
+Full-stack developer with 5+ years of experience building scalable web applications.
+Specialized in React, Node.js, and cloud technologies.
+
+TECHNICAL SKILLS
+Frontend: React, TypeScript, JavaScript, HTML, CSS, Redux, Next.js
+Backend: Node.js, Python, Express, Django, REST API, GraphQL
+Database: MongoDB, PostgreSQL, MySQL, Redis
+Cloud & DevOps: AWS, Docker, Kubernetes, CI/CD, Jenkins, GitHub Actions
+Tools: Git, Jira, Agile, Jest, Testing
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer | Tech Corp | Jan 2022 - Present
+• Developed responsive React applications serving 100,000+ users with 99.9% uptime
+• Implemented microservices architecture using Node.js and Docker, reducing deployment time by 60%
+• Led team of 5 developers in Agile environment, delivering 15+ features per quarter
+• Optimized database queries in PostgreSQL, improving response time by 45%
+• Integrated AWS services (Lambda, S3, DynamoDB) for serverless architecture
+
+Software Developer | StartupXYZ | Jun 2019 - Dec 2021
+• Built full-stack web applications using React, Node.js, and MongoDB
+• Implemented REST APIs with Express.js, handling 10,000+ requests per day
+• Reduced code redundancy by 50% through reusable component architecture
+• Collaborated with UX team to improve user engagement by 35%
+• Wrote comprehensive unit tests using Jest, achieving 85% code coverage
+
+EDUCATION
+Bachelor of Science in Computer Science | University Name | 2019
+GPA: 3.8/4.0
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect - Associate
+• MongoDB Certified Developer
+
+PROJECTS
+E-commerce Platform | React, Node.js, MongoDB, Stripe
+• Built full-featured online store with payment integration
+• Implemented real-time inventory management system
+• Deployed on AWS with auto-scaling capabilities
